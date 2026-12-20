@@ -2633,12 +2633,17 @@
             "score": 7.1,
             "date": "2026-11-27T01:45:08Z",
             "commit": "0b3ba3ed8eae47e5059841fa04d9d4f501afb76a"
+          },
+          {
+            "score": 7.6,
+            "date": "2026-12-04T09:42:10Z",
+            "commit": "745fb11c8f00701eead864e9d9ca86b6a6838cb7"
           }
         ],
         "current": {
-          "score": 7.6,
-          "date": "2026-12-04T09:42:10Z",
-          "commit": "745fb11c8f00701eead864e9d9ca86b6a6838cb7"
+          "score": 7.7,
+          "date": "2026-12-17T22:08:20Z",
+          "commit": "0b78b9eb6d2a8bdc5973183ba5059f6f16a77c5d"
         }
       },
       "ci-action": {
